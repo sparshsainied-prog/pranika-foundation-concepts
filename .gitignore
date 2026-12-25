@@ -1,0 +1,10 @@
+content.md
+directions.md
+BRIEF.md
+**/BRIEF.md
+notes/
+shots/
+node_modules/
+.DS_Store
+.claude/
+assets/

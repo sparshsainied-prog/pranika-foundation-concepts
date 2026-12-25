@@ -1,0 +1,403 @@
+<!DOCTYPE html>
+<html lang="en-IN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Pranika Foundation, Una. One lamp lights the next (design concept 2)</title>
+<meta name="description" content="Design concept for Pranika Foundation, a small education and welfare non-profit in Una, Himachal Pradesh. Children's education, skills training and community welfare. Give from ₹51.">
+<meta name="theme-color" content="#4A0F22">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preload" href="fonts/rozha-one.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/hind-400.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to the main content</a>
+
+<!-- Drawings: one clay diya in three layers (clay, the light that falls on it, the flame) -->
+<svg class="sprite" width="0" height="0" aria-hidden="true" focusable="false">
+  <defs>
+    <linearGradient id="gBody" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#9A5136"/><stop offset=".45" stop-color="#84412B"/><stop offset="1" stop-color="#5E2A1E"/>
+    </linearGradient>
+    <linearGradient id="gBodyShade" x1="0" y1="0" x2="0" y2="1">
+      <stop offset=".25" stop-color="#2A0810" stop-opacity="0"/><stop offset="1" stop-color="#2A0810" stop-opacity=".72"/>
+    </linearGradient>
+    <linearGradient id="gRim" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#B66A47"/><stop offset=".6" stop-color="#93492F"/><stop offset="1" stop-color="#733422"/>
+    </linearGradient>
+    <linearGradient id="gInner" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#5A2619"/><stop offset="1" stop-color="#34110E"/>
+    </linearGradient>
+    <linearGradient id="gOil" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#2B0D0B"/><stop offset=".7" stop-color="#3D1710"/><stop offset="1" stop-color="#2B0D0B"/>
+    </linearGradient>
+    <radialGradient id="gLitBody" gradientUnits="userSpaceOnUse" cx="262" cy="104" r="200">
+      <stop offset="0" stop-color="#FFB56B" stop-opacity=".9"/><stop offset=".3" stop-color="#F0803F" stop-opacity=".5"/><stop offset=".75" stop-color="#D9602F" stop-opacity=".12"/><stop offset="1" stop-color="#D9602F" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="gLitRim" gradientUnits="userSpaceOnUse" cx="266" cy="100" r="215">
+      <stop offset="0" stop-color="#FFE3B0"/><stop offset=".22" stop-color="#FFB870" stop-opacity=".9"/><stop offset=".6" stop-color="#F08A4A" stop-opacity=".45"/><stop offset="1" stop-color="#E0703A" stop-opacity=".12"/>
+    </radialGradient>
+    <radialGradient id="gLitInner" gradientUnits="userSpaceOnUse" cx="262" cy="100" r="150">
+      <stop offset="0" stop-color="#FF9C55" stop-opacity=".75"/><stop offset=".5" stop-color="#E06A35" stop-opacity=".3"/><stop offset="1" stop-color="#E06A35" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="gFlame" gradientUnits="userSpaceOnUse" x1="268" y1="100" x2="268" y2="20">
+      <stop offset="0" stop-color="#FFE9A8"/><stop offset=".3" stop-color="#FFCB63"/><stop offset=".68" stop-color="#FF9A3D"/><stop offset="1" stop-color="#F26A1E" stop-opacity=".55"/>
+    </linearGradient>
+    <filter id="b1" x="-40%" y="-40%" width="180%" height="180%"><feGaussianBlur stdDeviation="1"/></filter>
+    <filter id="b2" x="-60%" y="-60%" width="220%" height="220%"><feGaussianBlur stdDeviation="2.2"/></filter>
+    <filter id="b4" x="-60%" y="-60%" width="220%" height="220%"><feGaussianBlur stdDeviation="4"/></filter>
+    <filter id="b9" x="-100%" y="-100%" width="300%" height="300%"><feGaussianBlur stdDeviation="9"/></filter>
+    <clipPath id="cBody"><path d="M40 108C42 152 80 189 121 191L180 191C214 189 236 166 244 138C248 124 255 113 266 108C258 113 249 116 241 120C226 128 200 134 160 136C100 138 40 130 40 108Z"/></clipPath>
+
+    <symbol id="diya-clay" viewBox="0 0 300 230">
+      <ellipse cx="140" cy="194" rx="96" ry="9" fill="#1C040C" opacity=".6" filter="url(#b4)"/>
+      <path d="M40 108C42 152 80 189 121 191L180 191C214 189 236 166 244 138C248 124 255 113 266 108C258 113 249 116 241 120C226 128 200 134 160 136C100 138 40 130 40 108Z" fill="url(#gBody)"/>
+      <path d="M40 108C42 152 80 189 121 191L180 191C214 189 236 166 244 138C248 124 255 113 266 108C258 113 249 116 241 120C226 128 200 134 160 136C100 138 40 130 40 108Z" fill="url(#gBodyShade)"/>
+      <g clip-path="url(#cBody)" fill="none" stroke-linecap="round">
+        <path d="M44 132C92 154 216 152 258 128" stroke="#4E2118" stroke-width="1.6" opacity=".55"/>
+        <path d="M46 135C94 157 216 155 257 131" stroke="#B87253" stroke-width="1" opacity=".28"/>
+        <path d="M58 153C104 171 204 170 246 149" stroke="#4E2118" stroke-width="1.5" opacity=".5"/>
+        <path d="M60 156C106 174 204 173 245 152" stroke="#B87253" stroke-width=".9" opacity=".22"/>
+        <path d="M82 173C120 184 188 184 226 170" stroke="#431B14" stroke-width="1.4" opacity=".5"/>
+        <path d="M118 142c6 3 9 9 8 17" stroke="#431B14" stroke-width="1.1" opacity=".4"/>
+        <path d="M196 146c-3 6-2 12 3 17" stroke="#431B14" stroke-width="1" opacity=".35"/>
+      </g>
+      <g fill="#421A13" opacity=".55"><circle cx="78" cy="146" r="1.4"/><circle cx="141" cy="163" r="1.1"/><circle cx="173" cy="150" r="1.5"/><circle cx="212" cy="160" r="1.2"/><circle cx="103" cy="170" r="1"/><circle cx="232" cy="140" r="1.1"/></g>
+      <g fill="#C98562" opacity=".35"><circle cx="92" cy="141" r="1.1"/><circle cx="156" cy="146" r="1"/><circle cx="188" cy="168" r="1.2"/><circle cx="66" cy="136" r=".9"/></g>
+      <path d="M40 108C40 86 100 76 160 78C200 80 226 90 240 100C248 105 257 107 266 108C258 113 249 116 241 120C226 128 200 134 160 136C100 138 40 130 40 108Z" fill="url(#gRim)"/>
+      <path d="M53 108C55 92 104 87 158 89C196 91 220 97 234 104C240 107 246 108 252 108.5C246 110.5 240 113 234 116C220 122 196 126.5 158 127.5C104 129 53 124 53 108Z" fill="url(#gInner)"/>
+      <path d="M68 111C73 100 112 97 158 98C190 99 212 103 226 108.5C232 110 232 111 226 113C212 118.5 190 122 158 122.5C112 123 73 121 68 111Z" fill="url(#gOil)"/>
+      <path d="M84 116C120 120.5 180 120.5 214 115" fill="none" stroke="#7A3A2A" stroke-width="1" opacity=".5" stroke-linecap="round"/>
+      <path d="M41 104C46 86 102 77.5 160 79.5C199 81.5 224 90 239 99" fill="none" stroke="#D08C66" stroke-width="1.4" opacity=".45" stroke-linecap="round"/>
+      <path d="M96 85.5l5 1.5-2 3z" fill="#6B2F1F" opacity=".7"/>
+      <path d="M206 111.5C226 111 246 108.5 260 104.5L267 97" fill="none" stroke="#3A1A12" stroke-width="7.5" stroke-linecap="round" stroke-linejoin="round" opacity=".5"/>
+      <path d="M206 110.5C226 110 246 107.5 260 103.5L267 96.5" fill="none" stroke="#CDB999" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M210 109.5C228 109 246 106.5 259 102.5" fill="none" stroke="#F0E2C8" stroke-width="1.2" stroke-linecap="round" opacity=".6"/>
+      <path d="M263 100.5L267 96.5" fill="none" stroke="#33201A" stroke-width="5.5" stroke-linecap="round"/>
+    </symbol>
+
+    <symbol id="diya-lit" viewBox="0 0 300 230">
+      <path d="M40 108C42 152 80 189 121 191L180 191C214 189 236 166 244 138C248 124 255 113 266 108C258 113 249 116 241 120C226 128 200 134 160 136C100 138 40 130 40 108Z" fill="url(#gLitBody)"/>
+      <path d="M53 108C55 92 104 87 158 89C196 91 220 97 234 104C240 107 246 108 252 108.5C246 110.5 240 113 234 116C220 122 196 126.5 158 127.5C104 129 53 124 53 108Z" fill="url(#gLitInner)"/>
+      <path fill-rule="evenodd" d="M40 108C40 86 100 76 160 78C200 80 226 90 240 100C248 105 257 107 266 108C258 113 249 116 241 120C226 128 200 134 160 136C100 138 40 130 40 108ZM53 108C55 92 104 87 158 89C196 91 220 97 234 104C240 107 246 108 252 108.5C246 110.5 240 113 234 116C220 122 196 126.5 158 127.5C104 129 53 124 53 108Z" fill="url(#gLitRim)"/>
+      <ellipse cx="226" cy="112" rx="19" ry="3.2" fill="#FFD9A0" opacity=".85" filter="url(#b1)"/>
+      <ellipse cx="170" cy="116" rx="46" ry="2.4" fill="#FFB877" opacity=".35" filter="url(#b1)"/>
+      <path d="M232 109C246 107.5 254 105.5 260 103.5L266 97.5" fill="none" stroke="#FFF0D0" stroke-width="3" stroke-linecap="round" opacity=".75"/>
+      <circle cx="266.5" cy="97" r="3.4" fill="#FF7A1F"/>
+      <ellipse cx="238" cy="196" rx="58" ry="5" fill="#FF9A3D" opacity=".35" filter="url(#b4)"/>
+    </symbol>
+
+    <symbol id="flame" viewBox="0 0 300 230">
+      <ellipse cx="269" cy="64" rx="22" ry="40" fill="#FF8A2A" opacity=".5" filter="url(#b9)"/>
+      <path d="M267.5 100C252 93 250 71 261 49C265 41 267.5 31 268.5 21C273 35 286 55 286.5 76C287 92 280 100.5 267.5 100Z" fill="url(#gFlame)" filter="url(#b1)"/>
+      <path d="M268 98.5C259 93 259 79 264.5 65C266.5 60 268 55 268.5 49C271 58 277.5 70 277.5 82C277.5 92 274 98.5 268 98.5Z" fill="#FFFBEA" opacity=".92" filter="url(#b2)"/>
+      <ellipse cx="267.5" cy="92" rx="3.6" ry="7" fill="#8A3418" opacity=".5" filter="url(#b1)"/>
+    </symbol>
+
+    <symbol id="mark" viewBox="0 0 64 64">
+      <path d="M8 43C16 48.5 42 49.5 57 42.5C55 53 45.5 60 33 60C20.5 60 11 53.5 8 43Z" fill="#F2A7B8"/>
+      <path fill="#FF9A3D" fill-rule="evenodd" d="M21.5 23.5C21.5 15 28 10.5 31.5 3.5C33.5 11.5 45 18.5 45 29.5C45 37 39.5 42.5 32.5 42.5C30.8 42.5 29.2 42.2 27.8 41.600V52.5C27.8 54.2 26.4 55.6 24.650 55.6C22.9 55.6 21.5 54.2 21.5 52.5ZM27.8 29.5C27.8 33.2 29.9 36 32.7 36C35.8 36 38.3 33.3 38.3 29.7C38.3 25.5 34.5 22.2 32.3 18.2C30.3 22 27.8 25.5 27.8 29.5Z"/>
+    </symbol>
+  </defs>
+</svg>
+
+<p class="concept-bar">Design concept, not the live website. <a href="../index.html">All four designs</a></p>
+
+<header class="top wrap">
+  <a class="brand" href="#main" aria-label="Pranika Foundation, top of page">
+    <svg class="brand-mark" viewBox="0 0 64 64" width="44" height="44" aria-hidden="true"><use href="#mark"/></svg>
+    <span class="brand-name">Pranika <span>Foundation</span></span>
+  </a>
+  <nav aria-label="Sections">
+    <a href="#work">Our work</a>
+    <a href="#people">People</a>
+    <a href="#give">Give</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<main id="main">
+
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div class="hero-text">
+        <p class="place">Una, Himachal Pradesh</p>
+        <h1>Every child deserves a chance to learn and rise</h1>
+        <p class="lede">Pranika Foundation is a small non-profit in Una. We help children learn and stay in school, and we stand with their families.</p>
+        <p class="hero-actions">
+          <a class="btn" href="#give">Donate from ₹51</a>
+          <a class="quiet" href="#volunteer">Or volunteer with us</a>
+        </p>
+      </div>
+      <div class="hero-lamps" aria-hidden="true">
+        <div class="lamp-art h1l">
+          <span class="glow"></span><span class="pool"></span>
+          <svg viewBox="0 0 300 230"><use href="#diya-clay"/><use class="lit" href="#diya-lit"/><g class="flame"><use class="flick" href="#flame"/></g></svg>
+        </div>
+        <div class="lamp-art h2l unlit"><svg viewBox="0 0 300 230"><use href="#diya-clay"/></svg></div>
+        <div class="lamp-art h3l unlit"><svg viewBox="0 0 300 230"><use href="#diya-clay"/></svg></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="work" id="work">
+    <div class="wrap work-grid">
+      <h2>What we do in Una and the villages nearby</h2>
+      <ol class="work-list">
+        <li>
+          <h3>Education</h3>
+          <p>School supplies, learning support and encouragement for children who need a helping hand to stay in school.</p>
+        </li>
+        <li>
+          <h3>Skills</h3>
+          <p>Practical training that helps young people and women move toward standing on their own feet.</p>
+        </li>
+        <li>
+          <h3>Community welfare</h3>
+          <p>We respond to local needs, from health awareness to seasonal relief.</p>
+        </li>
+      </ol>
+      <p class="belief">We believe every child deserves the chance to learn, and every community deserves the chance to grow.</p>
+    </div>
+  </section>
+
+  <section class="lamps" id="values" aria-labelledby="values-h">
+    <div class="stage">
+      <div class="warm" aria-hidden="true"></div>
+      <div class="floor" aria-hidden="true"></div>
+      <div class="stage-head wrap">
+        <h2 id="values-h">Four values, each lit from the one before</h2>
+      </div>
+      <ol class="row">
+        <li class="lamp l1">
+          <div class="lamp-art">
+            <span class="glow"></span><span class="pool"></span>
+            <svg viewBox="0 0 300 230" aria-hidden="true"><use href="#diya-clay"/><use class="lit" href="#diya-lit"/><g class="flame"><use class="flick" href="#flame"/></g></svg>
+          </div>
+          <div class="cap"><h3>Compassion</h3><p>We care about the person in front of us.</p></div>
+        </li>
+        <li class="lamp l2">
+          <div class="lamp-art">
+            <span class="glow"></span><span class="pool"></span>
+            <svg viewBox="0 0 300 230" aria-hidden="true"><use href="#diya-clay"/><use class="lit" href="#diya-lit"/><g class="flame"><use class="flick" href="#flame"/></g></svg>
+          </div>
+          <div class="cap"><h3>Dignity</h3><p>We help in a way that respects people's self-worth. Never as charity that looks down.</p></div>
+        </li>
+        <li class="lamp l3">
+          <div class="lamp-art">
+            <span class="glow"></span><span class="pool"></span>
+            <svg viewBox="0 0 300 230" aria-hidden="true"><use href="#diya-clay"/><use class="lit" href="#diya-lit"/><g class="flame"><use class="flick" href="#flame"/></g></svg>
+          </div>
+          <div class="cap"><h3>Responsibility</h3><p>Every rupee and every promise is accounted for.</p></div>
+        </li>
+        <li class="lamp l4">
+          <div class="lamp-art">
+            <span class="glow"></span><span class="pool"></span>
+            <svg viewBox="0 0 300 230" aria-hidden="true"><use href="#diya-clay"/><use class="lit" href="#diya-lit"/><g class="flame"><use class="flick" href="#flame"/></g></svg>
+          </div>
+          <div class="cap"><h3>Community</h3><p>People showing up for each other.</p></div>
+        </li>
+      </ol>
+      <svg class="ember" viewBox="0 0 300 230" aria-hidden="true"><use href="#flame"/></svg>
+      <p class="finale wrap"><span>One lamp lights the next.</span> Compassion, dignity, responsibility and community, all burning together.</p>
+    </div>
+  </section>
+
+  <section class="ground" id="ground">
+    <div class="wrap">
+      <h2>On the ground</h2>
+
+      <article class="story story-a">
+        <figure class="ph">
+          <img src="img/beautician-training.webp" width="623" height="780" loading="lazy" alt="A trainer shows eyebrow threading on a woman in a salon chair while another woman helps. A Pranika Foundation banner hangs on the wall behind them.">
+          <figcaption>A threading lesson at the free beautician training, under the Foundation's banner.</figcaption>
+        </figure>
+        <div class="story-text">
+          <p class="kicker">Learn and Earn</p>
+          <h3>Free beautician training in Una</h3>
+          <p>Women in Una learn beauty skills at no cost. The training is part of our Learn and Earn programme.</p>
+        </div>
+      </article>
+
+      <article class="story story-b">
+        <div class="story-text">
+          <p class="kicker">Diwali 2026</p>
+          <h3>Sharing happiness on Diwali</h3>
+          <p>On Diwali we visited families and shared diyas and warm bedding.</p>
+        </div>
+        <div class="trio">
+          <figure class="ph p-quilt">
+            <img src="img/quilts.webp" width="541" height="398" loading="lazy" alt="Folded white quilts and a patterned blanket laid out on a cot at night.">
+            <figcaption>Quilts and a blanket, ready to hand over.</figcaption>
+          </figure>
+          <figure class="ph p-madhu">
+            <img src="img/madhu-looking-down.webp" width="532" height="355" loading="lazy" alt="Madhu Gupta looking down, standing beside the Pranika Foundation banner on a wire fence at night.">
+            <figcaption>Madhu Gupta on the Diwali visit, beside the banner.</figcaption>
+          </figure>
+          <figure class="ph p-box">
+            <img src="img/diya-box.webp" width="224" height="205" loading="lazy" alt="Hands holding a yellow box of four painted diyas, pink and blue.">
+            <figcaption>A box of painted diyas.</figcaption>
+          </figure>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <section class="people" id="people">
+    <div class="wrap">
+      <h2>The people behind it</h2>
+      <div class="founder">
+        <figure class="niche niche-big">
+          <img src="img/madhu-gupta.webp" width="760" height="726" loading="lazy" alt="Portrait of Madhu Gupta in a madder red silk sari with a woven border, smiling slightly.">
+        </figure>
+        <div class="founder-text">
+          <p class="role">Founder and Director</p>
+          <h3>Madhu Gupta</h3>
+          <p>Madhu holds an M.Tech and an MBA, and she teaches online. She leads Pranika Foundation from Una.</p>
+          <p class="founder-note">The red on this page is taken from her sari.</p>
+        </div>
+      </div>
+      <div class="team">
+        <article class="member">
+          <figure class="niche"><img src="img/moksh-gupta.webp" width="440" height="541" loading="lazy" alt="Portrait of Moksh Gupta in a white shirt."></figure>
+          <div>
+            <p class="role">Co-Founder and Director</p>
+            <h3>Moksh Gupta</h3>
+            <p>Studying B.A. LL.B at National Law University, Jodhpur.</p>
+          </div>
+        </article>
+        <article class="member">
+          <figure class="niche niche-photo"><img src="img/shama.webp" width="440" height="585" loading="lazy" alt="Portrait of Shama in a patterned jacket, smiling."></figure>
+          <div>
+            <p class="role">Manager</p>
+            <h3>Shama</h3>
+            <p>Holds an MCA.</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="give" id="give">
+    <div class="wrap give-grid">
+      <div class="give-intro">
+        <h2>Give for a cause</h2>
+        <p>Four small, exact amounts. Choose one to see what it covers. A thaali is a full plate of food.</p>
+      </div>
+      <form class="give-form" id="give-form" action="#give">
+        <fieldset>
+          <legend class="vh">Choose a gift</legend>
+          <label class="gift">
+            <input type="radio" name="gift" value="Thaali for one" data-price="₹51" data-unit="per child">
+            <svg class="mini" viewBox="0 0 300 230" aria-hidden="true"><use href="#diya-clay"/><use class="lit" href="#diya-lit"/><g class="flame"><use href="#flame"/></g></svg>
+            <span class="gift-name">Thaali for one</span>
+            <span class="gift-price"><b>₹51</b> per child</span>
+          </label>
+          <label class="gift">
+            <input type="radio" name="gift" value="Thaali for ten" data-price="₹501" data-unit="per batch">
+            <svg class="mini" viewBox="0 0 300 230" aria-hidden="true"><use href="#diya-clay"/><use class="lit" href="#diya-lit"/><g class="flame"><use href="#flame"/></g></svg>
+            <span class="gift-name">Thaali for ten</span>
+            <span class="gift-price"><b>₹501</b> per batch</span>
+          </label>
+          <label class="gift">
+            <input type="radio" name="gift" value="Combat poverty" data-price="₹101" data-unit="per member">
+            <svg class="mini" viewBox="0 0 300 230" aria-hidden="true"><use href="#diya-clay"/><use class="lit" href="#diya-lit"/><g class="flame"><use href="#flame"/></g></svg>
+            <span class="gift-name">Combat poverty</span>
+            <span class="gift-price"><b>₹101</b> per member</span>
+          </label>
+          <label class="gift">
+            <input type="radio" name="gift" value="Books, notebooks, pens" data-price="₹500" data-unit="per child">
+            <svg class="mini" viewBox="0 0 300 230" aria-hidden="true"><use href="#diya-clay"/><use class="lit" href="#diya-lit"/><g class="flame"><use href="#flame"/></g></svg>
+            <span class="gift-name">Books, notebooks, pens</span>
+            <span class="gift-price"><b>₹500</b> per child</span>
+          </label>
+        </fieldset>
+        <p class="give-out" id="give-out" role="status" aria-live="polite">This is a design preview. No payment is taken on this page.</p>
+      </form>
+      <p class="campaigns">Our campaigns: Books Beyond Boundaries, Help Abandoned Elderly Mothers, Sponsor a Girl's Education, and Women Empowerment.</p>
+    </div>
+  </section>
+
+  <section class="aims" id="aims">
+    <div class="wrap aims-grid">
+      <div class="aims-head">
+        <h2>What we are working toward</h2>
+        <p>We are a young foundation. These five are aims, and we are working toward them one step at a time.</p>
+      </div>
+      <ol class="aims-list">
+        <li>Education and skill development</li>
+        <li>Food and poverty relief: food, community kitchens and livelihoods</li>
+        <li>Elder care and inclusion</li>
+        <li>Public health: blood donation camps, medical camps and awareness</li>
+        <li>Disaster relief and rehabilitation</li>
+      </ol>
+      <div class="creed">
+        <p><b>How we work.</b> Quietly and steadily, at the grassroots, with complete transparency.</p>
+        <p><b>What we hope for.</b> A society where every child has access to education, every family lives with dignity, and every community has the chance to grow.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="volunteer" id="volunteer">
+    <div class="wrap vol-grid">
+      <div>
+        <h2>Volunteer with us</h2>
+        <p>Help on the ground in Una, online, or both. Weekdays, weekends or flexible hours all work.</p>
+        <p class="note">This form is a design preview. Nothing you type is sent or saved.</p>
+      </div>
+      <form class="vol-form" id="vol-form" action="#volunteer" novalidate>
+        <label for="v-name">Your name</label>
+        <input id="v-name" name="name" type="text" autocomplete="name">
+        <label for="v-phone">Phone number</label>
+        <input id="v-phone" name="phone" type="tel" autocomplete="tel" inputmode="tel">
+        <label for="v-help">How would you like to help?</label>
+        <select id="v-help" name="help">
+          <option>Education and teaching</option>
+          <option>Food and relief</option>
+          <option>Community support</option>
+          <option>Healthcare</option>
+          <option>Environment</option>
+          <option>Awareness</option>
+          <option>Digital and IT</option>
+          <option>Photography and media</option>
+          <option>Events</option>
+          <option>Animal welfare</option>
+        </select>
+        <button class="btn" type="submit">Send (preview)</button>
+        <p class="vol-out" id="vol-out" role="status" aria-live="polite" hidden>This is a design preview, so nothing was sent. To volunteer for real, <a href="https://wa.me/917876361971">message the Foundation on WhatsApp</a>.</p>
+      </form>
+    </div>
+  </section>
+
+  <section class="contact" id="contact">
+    <div class="wrap contact-grid">
+      <h2>Talk to us</h2>
+      <div class="contact-ways">
+        <a class="way" href="https://wa.me/917876361971"><span>WhatsApp</span><b>+91 78763 61971</b></a>
+        <a class="way" href="tel:+917876361971"><span>Call</span><b>+91 78763 61971</b></a>
+        <a class="way" href="mailto:pranikafoundation@gmail.com"><span>Email</span><b>pranikafoundation@gmail.com</b></a>
+      </div>
+      <div class="contact-facts">
+        <p>Monday to Saturday, 9 am to 6 pm</p>
+        <address>1B, Friends Colony, Ward No-1,<br>Distt. Una, Himachal Pradesh 174303</address>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <div class="wrap foot-grid">
+    <div class="brand">
+      <svg class="brand-mark" viewBox="0 0 64 64" width="44" height="44" aria-hidden="true"><use href="#mark"/></svg>
+      <span class="brand-name">Pranika <span>Foundation</span></span>
+    </div>
+    <p>Registered Section 8 non-profit company, incorporated 16 April 2026.<br>CIN U88900HP2026NPL012613</p>
+    <p class="foot-concept">Design concept, not the live website. <a href="../index.html">All four designs</a></p>
+  </div>
+</footer>
+
+<script src="main.js" defer></script>
+</body>
+</html>
